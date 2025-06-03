@@ -160,7 +160,6 @@ You may find this domain to be more technical than others, and if you have exper
   - **Grant rule**: allows a subject to grant rights to an object
   - **Create rule**: allows a subject to create new rights
   - **Remove rule**: allows a subject to remove rights it has
-
 - **Clark-Wilson**:
   - Designed to protect integrity using the access control triplet (subject/program/object)
   - Clark-Wilson has three rules of integrity: well-formed transactions (transactions must follow specific rules), certification rule (processes must be certified as meeting the model's requirements), and enforcement rule (the system must enforce the certification rule)
@@ -174,7 +173,6 @@ You may find this domain to be more technical than others, and if you have exper
     - **Constrained Data Items (CDIs)**: objects at a higher-level of protection; CDIs can only be manipulated by a TP
     - **Unconstrained Data Items (UDIs)**: can be accessed directly by the subject, and do not need to go through a intermediary like a TP
     - **Integrity Verification Procedures (IVPs)**: a way to audit the TP, checking for internal and external consistency
-
 - **Brewer and Nash Model**:
   - AKA "ethical wall", and "cone of silence"
   - Primarily used to prevent conflicts of interest, by restricting access to information that could create a conflict; created to permit access controls that change dynamically based on a user's previous activity
@@ -259,7 +257,6 @@ This objective relates to identifying vulnerabilities and corresponding mitigati
   - Management of data flow seeks to minimize latency/delays, keep traffic confidential (i.e. using encryption), not overload traffic (i.e. load balancer), and can be provided by network devices/applications and services
   - While attackers may initially target client computers, servers are often the goal
   - **Mitigation**: regular patching, deploying hardened server OS images for builds, and use host-based firewalls
-
 - 3.5.3 Database systems
   - Databases often store a company's most sensitive data (e.g. proprietary, CC info, PHI, and PII)
   - **Cardinality**: refers to the number of rows in a table
@@ -272,7 +269,6 @@ This objective relates to identifying vulnerabilities and corresponding mitigati
   - Attackers may use inference or aggregation to obtain confidential information
   - **Aggregation attack**: based on math; process where SQL provides a number of functions that combine records from one or more tables to produce potentially useful info
   - **Inference attack**: based on human deduction; involves combining several pieces of nonsensitive info to gain access to that which should be classified at a higher level; inference makes use of the human mind’s deductive capacity rather than the raw mathematical ability of database platforms
-
 - 3.5.4 Cryptographic systems
   - Goal of a well-implemented cryptographic system is to make compromise too time-consuming and/or expensive
   - Each component has vulnerabilities:
@@ -290,7 +286,6 @@ This objective relates to identifying vulnerabilities and corresponding mitigati
       - always base key length on requirements and sensitivity of the data being handled
     - Algorithms: choose algorithms (or ciphers) with a large key space and a large random **key value** (key value is used by an algorithm for the encryption process)
       - algorithms themselves are not secret; they have extensive public details about history and how they function
-
 - 3.5.5 Industrial Control Systems (ICS)
   - **Industrial control systems (ICS)**: a form of computer-management device that controls industrial processes and machines, also known as operational technology (OT); there are several forms of ICS including distributed control systems (DCS), programmable logic controllers (PLC), and supervisory control and data acquisition (SCADA)
   - **Supervisory control and data acquisition (SCADA)**: systems used to control physical devices like those in an electrical power plant or factory; SCADA systems are well suited for distributed environments, such as those spanning continents
@@ -380,7 +375,6 @@ This objective relates to identifying vulnerabilities and corresponding mitigati
     - Note that FaaS is a subcategory of PaaS
     - Applications developed on serverless architecture are similar to microservices, and each function is created to operate independently and autonomously
     - A serverless model, as in other CSP models, is a shared security model,and your org and the CSP share security responsibility
-
 - 3.5.12 Embedded systems
   - **Embedded systems**: any form of computing component added to an existing mechanical or electrical system for the purpose of providing automation, remote control, and/or monitoring; usually including a limited set of specific functions
     - Embedded systems can be a security risk because they are generally static, with admins having no way to update or address security vulns (or vendors are slow to patch)
@@ -667,7 +661,6 @@ This objective relates to identifying vulnerabilities and corresponding mitigati
       - visibility
       - composition of the surrounding area
       - area accessibility
-
 - Facility Design:
   - The top priority of security should always be the protection of the life and safety of personnel
   - In the US, follow the guidelines and requirements from Occupational Safety and Health Administration (OSHA), and Environmental Protection Agency (EPA)
